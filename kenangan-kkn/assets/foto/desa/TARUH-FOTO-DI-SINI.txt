@@ -1,0 +1,4 @@
+Folder ini opsional — untuk foto desa, kelompok, atau momen KKN
+kalau nanti kamu mau menambahkan galeri foto tambahan di halaman.
+
+Belum dipakai otomatis oleh index.html saat ini.

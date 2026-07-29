@@ -1,0 +1,9 @@
+Taruh foto tiap teman kelompok di folder ini.
+
+Contoh: 1.jpg, 2.jpg, 3.jpg, dst — atau nama bebas seperti budi.jpg, sarah.png.
+Lalu sesuaikan nama file itu di js/friends-data.js pada bagian "photo".
+
+Kalau foto belum ditaruh / nama filenya salah, kartu akan otomatis
+menampilkan inisial nama sebagai gantinya — jadi halaman tidak akan error.
+
+Rekomendasi: foto persegi (rasio 1:1) hasilnya paling rapi.

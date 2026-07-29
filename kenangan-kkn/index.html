@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kenangan KKN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="assets/music/Hindia - Kita ke Sana (Official Lyric Video).mp3" type="audio/mpeg">
+</audio>
+<div class="music-toggle" id="musicToggle" role="button" tabindex="0" aria-label="Putar atau hentikan musik">
+  <div class="cassette" id="cassetteIcon">
+    <div class="reel l"></div>
+    <div class="reel r"></div>
+  </div>
+  <span id="musicLabel">putar lagu</span>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <canvas id="fireflies"></canvas>
+  <div class="eyebrow">Campurejo 1 · kkn 381 </div>
+  <h1>349 hari yang<br>tak pernah <span>selesai</span></h1>
+  <p class="sub">Untuk Kelompok 381, dan setiap orang yang membuat rumah kedua terasa seperti rumah.</p>
+  <div class="day-counter">
+    <b>[ 30 ]</b> hari mengabdi · <b>[ 10 ]</b> orang jadi keluarga · <b>[ ∞ ]</b> kenangan yang tersimpan
+  </div>
+  <div class="scroll-cue">gulir ke bawah ↓</div>
+  <div class="countdown-box">
+  <div class="countdown-title">Menuju Kepulangan</div>
+
+  <div class="countdown">
+    <div>
+      <span id="days">00</span>
+      <small>Hari</small>
+    </div>
+
+    <div>
+      <span id="hours">00</span>
+      <small>Jam</small>
+    </div>
+
+    <div>
+      <span id="minutes">00</span>
+      <small>Menit</small>
+    </div>
+
+    <div>
+      <span id="seconds">00</span>
+      <small>Detik</small>
+    </div>
+  </div>
+</div>
+</section>
+
+<div class="stitch"><svg viewBox="0 0 900 24" preserveAspectRatio="none"><path d="M0,12 L900,12" stroke="#3B2F26" stroke-width="1.5" stroke-dasharray="10 8" opacity="0.35"/></svg></div>
+
+<!-- ============ JOURNAL ============ -->
+<section>
+  <div class="eyebrow" style="text-align:center; margin-bottom:1rem;">catatan perjalanan</div>
+  <h2 style="text-align:center; font-size:clamp(2rem,5vw,2.8rem); margin-bottom:3rem;">Halaman-halaman yang kutulis di sana</h2>
+
+  <div class="journal-entry">
+    <div class="tape"></div>
+    <div class="date">Hari pertama</div>
+    <h3>Datang sebagai orang asing</h3>
+    <p>Waktu itu aku turun dari mobil bak dengan tas ransel yang terlalu berat dan hati yang penuh tanda tanya. Jalan desa masih asing, wajah-wajah warga masih baru. Aku tidak tahu kalau tempat ini akan jadi salah satu bab paling berharga dalam hidupku.</p>
+  </div>
+
+  <div class="journal-entry">
+    <div class="tape"></div>
+    <div class="date">Minggu kedua</div>
+    <h3>Belajar bahasa yang tak diajarkan di kampus</h3>
+    <p>Bukan cuma bahasa daerah, tapi bahasa kesabaran, bahasa gotong royong, bahasa secangkir kopi yang selalu disuguhkan meski kami cuma numpang lewat. Program kerja mulai jalan, tapi yang paling banyak mengajari justru obrolan-obrolan kecil di teras rumah warga.</p>
+  </div>
+
+  <div class="journal-entry">
+    <div class="tape"></div>
+    <div class="date">Pertengahan</div>
+    <h3>Rumah kedua yang tak direncanakan</h3>
+    <p>Entah sejak kapan, "pulang" mulai berarti dua tempat. Anak-anak kecil yang dulu malu-malu kini berlarian memanggil nama kami dari kejauhan. Ibu kos yang dulu terasa kaku kini menyiapkan sarapan seperti untuk anaknya sendiri.</p>
+  </div>
+
+  <div class="journal-entry">
+    <div class="tape"></div>
+    <div class="date">Hari terakhir</div>
+    <h3>Pulang membawa lebih banyak dari yang kubawa datang</h3>
+    <p>Koper yang sama, tapi isinya berbeda. Ada tawa warga, ada pelajaran yang tak ada di buku, ada nama-nama yang akan kurindukan diam-diam. KKN selesai secara administrasi, tapi ceritanya baru saja dimulai untuk terus dikenang.</p>
+  </div>
+</section>
+
+<div class="stitch"><svg viewBox="0 0 900 24" preserveAspectRatio="none"><path d="M0,12 L900,12" stroke="#3B2F26" stroke-width="1.5" stroke-dasharray="10 8" opacity="0.35"/></svg></div>
+
+<!-- ============ LETTER ============ -->
+<section>
+  <div class="letter-wrap">
+    <div class="eyebrow" style="margin-bottom:0.8rem;">sepucuk surat</div>
+    <h2>Untuk Kelompok 381,</h2>
+    <p>Kita datang sebagai mahasiswa dengan latar belakang yang berbeda-beda. Ada yang belum saling mengenal, ada yang masih canggung untuk memulai percakapan. Namun waktu perlahan mengubah semuanya.</p>
+
+<p>Selama beberapa minggu ini, kita berbagi ruang yang sama, makanan yang sama, cerita yang sama, bahkan kelelahan yang sama. Kita belajar bahwa kebersamaan tidak dibangun dari kesamaan, melainkan dari kesediaan untuk saling memahami.</p>
+
+<p>Terima kasih untuk setiap bantuan yang diberikan tanpa diminta, untuk setiap candaan yang mencairkan suasana, dan untuk setiap dukungan yang membuat hari-hari berat terasa lebih ringan. Kalian bukan hanya rekan satu kelompok, tetapi telah menjadi bagian dari perjalanan hidup yang akan selalu memiliki tempat tersendiri di hati.</p>
+
+<p>Ketika nanti kita kembali pada kesibukan masing-masing, mungkin yang tersisa hanyalah foto, video, dan cerita. Namun kenangan tentang bagaimana kita tumbuh, belajar, dan berjuang bersama akan selalu menjadi bagian yang tidak terlupakan.</p>
+
+<p>Karena pada akhirnya, hal terbaik yang kami bawa pulang dari KKN ini bukan hanya hasil program kerja, melainkan orang-orang hebat yang berjalan bersama dalam prosesnya.</p>
+
+<div class="sign">— Untuk keluarga kecil bernama Kelompok 381 ❤️</div>
+  </div>
+</section>
+<div class="group-photo">
+  <div class="sign">Beragam Memori Yang Sudah Dilewati ❤️</div>
+  <img src="assets/foto/album/utama.jpeg" alt="Foto Kelompok 381">
+</div>
+
+<!-- ALBUM KENANGAN -->
+<div class="album-title">Beberapa halaman yang berhasil kami abadikan 📸</div>
+
+<div class="memory-gallery">
+
+  <div class="memory-item">
+    <img src="assets/foto/album/foto1.jpeg" alt="">
+  </div>
+
+  <div class="memory-item">
+    <img src="assets/foto/album/foto2.jpeg" alt="">
+  </div>
+
+  <div class="memory-item">
+    <img src="assets/foto/album/foto3.jpeg" alt="">
+  </div>
+
+  <div class="memory-item">
+    <img src="assets/foto/album/foto4.jpeg" alt="">
+  </div>
+
+</div>
+
+<div class="stitch"><svg viewBox="0 0 900 24" preserveAspectRatio="none"><path d="M0,12 L900,12" stroke="#3B2F26" stroke-width="1.5" stroke-dasharray="10 8" opacity="0.35"/></svg></div>
+
+<!-- ============ FRIENDS ============ -->
+<section>
+  <div class="eyebrow" style="text-align:center; margin-bottom:1rem;">teman seperjuangan</div>
+  <h2 style="text-align:center; font-size:clamp(2rem,5vw,2.8rem); margin-bottom:1rem;">Untuk mereka yang selalu ada</h2>
+  <p style="text-align:center; color:var(--ink-soft); font-style:italic; max-width:500px; margin:0 auto;">Klik tiap kartu untuk membaca pesan pribadi — seperti membalik polaroid lama.</p>
+
+  <div class="friends-grid" id="friendsGrid">
+    <!-- Kartu-kartu ini dirender otomatis dari js/friends-data.js -->
+  </div>
+</section>
+
+<!-- ============ CLOSING ============ -->
+<section class="closing">
+  <div class="eyebrow" style="margin-bottom:1rem;">penutup</div>
+  <h2>Sampai jumpa,<br>bukan selamat tinggal.</h2>
+  <p>Beberapa cerita tidak benar-benar selesai —<br>ia hanya berpindah tempat, dari yang dijalani menjadi yang dikenang.</p>
+  <div class="made-with">dibuat dengan rasa syukur oleh Campurejo 1 · kkn 381</div>
+</section>
+
+<script src="js/friends-data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
