@@ -55,7 +55,7 @@ const FRIENDS = [
     name: "Afri",
     role: "Divisi Perlengkapan",
     photo: "assets/foto/teman/Afri.jpeg",
-    note: "Selalu siap membantu siapa saja tanpa banyak bicara, kecuali kalau sudah ada telepon dari pacar yang langsung bikin mode patuh aktif. ❤️"
+    note: "Terima kasih sudah selalu hadir dengan ketulusan dan kesediaan membantu siapa saja tanpa banyak meminta balasan. ❤️"
   },
   {
     name: "Afif",
